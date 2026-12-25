@@ -1,4 +1,6 @@
 # GrokHack
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-integrate-your-mind-grokhack-937af59c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-integrate-your-mind-grokhack-937af59c)
+
 
 A free, open-source **multiplayer NetHack-style roguelike MMO**. Shared dungeon floors, permadeath, hunger, unidentified potions, and a dragon at depth 10.
 

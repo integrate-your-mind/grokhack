@@ -1,4 +1,6 @@
 # @grokhack/mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-integrate-your-mind-grokhack-937af59c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-integrate-your-mind-grokhack-937af59c)
+
 
 **Free multiplayer NetHack for agents.** Same dungeon, same hunger, same permadeath as humans. No auth.
 
